@@ -28,7 +28,7 @@ A sample of how this can be extracted from the docker image:
   "java.image": "eclipse-temurin:17.0.7_7-jre", <8>
   "logstash.version": "biz.paluch.logging:logstash-gelf:1.14.1",
   "microprofile.configs": "opentrace,metrics",
-  "oracle-jdbc.version": "com.oracle.database.jdbc:ojdbc10:19.7.0.0,com.oracle.database.nls:orai18n:19.7.0.0",
+  "oracle-jdbc.version": "com.oracle.database.jdbc:ojdbc10:19.7.0.0",
   "wildfly.modules": "logstash,oracle-jdbc,ibm-mq", <9>
   "wildfly.properties.file": "/home/icellmobilsoft/config/wildfly.properties", <10>
   "wildfly.version": "27.0.1.Final" <11>
