@@ -1,0 +1,5 @@
+= v8.0.0
+
+.Changes compared to the previous version
+
+* https://www.wildfly.org/news/2026/10/22/WildFly-42-is-released/[WildFly 42] upgrade

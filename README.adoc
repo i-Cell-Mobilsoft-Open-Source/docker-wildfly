@@ -30,6 +30,7 @@ The docker images contain the following components:
 |5.0.x                |Jakarta EE 10 |21 |WildFly 38.0.1.Final
 |6.0.x                |Jakarta EE 10 |21 |WildFly 39.0.1.Final
 |7.0.x                |Jakarta EE 11 |25 |WildFly 41.0.1.Final
+|8.0.x                |Jakarta EE 11 |25 |WildFly 42.0.1.Final
 |===
 
 The repository is a collection of wildfly docker images used in icellmobilsoft,
